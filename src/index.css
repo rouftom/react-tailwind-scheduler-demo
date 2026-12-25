@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+
+/*
+ * The demo consumes the published package: Tailwind must scan its `dist/` to
+ * find the classes used by the components. Anyone installing
+ * `@rouftomb/scheduler` does exactly the same.
+ */
+@source '../node_modules/@rouftomb/scheduler/dist';
+
+/* The `--rt-*` tokens are injected at runtime by `src/theme.js`
+   (`tokensToCssText`), to show how to switch themes without a rebuild. */
