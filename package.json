@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@rouftomb/core": "^0.3.0",
-    "@rouftomb/scheduler": "^0.5.0",
+    "@rouftomb/scheduler": "^0.5.1",
     "framer-motion": "15.0.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
