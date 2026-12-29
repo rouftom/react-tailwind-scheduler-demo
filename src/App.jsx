@@ -279,10 +279,10 @@ export default function App() {
             </span>
           </div>
 
-          <div className="ms-auto flex items-center gap-2">
+          <div className="ms-auto flex items-start gap-2">
             <div className="hidden w-36 md:block">
               <Select
-                label="Language"
+                ariaLabel="Language"
                 value={locale}
                 options={locales}
                 onChange={setLocale}
@@ -291,7 +291,7 @@ export default function App() {
 
             <div className="hidden w-28 lg:block">
               <Select
-                label="Color"
+                ariaLabel="Color"
                 value={theme}
                 options={themeOptions}
                 onChange={setTheme}
