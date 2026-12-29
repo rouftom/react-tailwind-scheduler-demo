@@ -4,13 +4,11 @@
   "private": true,
   "type": "module",
   "description": "Demo and playground for the Tailwind scheduler (@rouftomb/scheduler)",
-  "homepage": "https://rouftom.github.io/react-tailwind-scheduler-demo/",
+  "homepage": "https://react-tailwind-scheduler-demo.muller-roufaou.workers.dev/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "preview": "vite preview"
   },
   "dependencies": {
     "@rouftomb/core": "^0.3.0",
@@ -22,7 +20,6 @@
   "devDependencies": {
     "@tailwindcss/vite": "^4.1.18",
     "@vitejs/plugin-react": "^6.3.1",
-    "gh-pages": "^6.3.0",
     "tailwindcss": "^4.1.18",
     "vite": "^8.4.3"
   },

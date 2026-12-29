@@ -2,7 +2,7 @@
 
 Playground for the Tailwind scheduler (Tailwind v4 + React 19) under Vite.
 
-Live demo: <https://rouftom.github.io/react-tailwind-scheduler-demo/>
+Live demo: <https://react-tailwind-scheduler-demo.muller-roufaou.workers.dev/>
 
 ## Setup
 
@@ -17,10 +17,13 @@ npm run preview    # preview the production build
 
 ## Deployment
 
-The demo is published to GitHub Pages from the `gh-pages` branch:
+The demo runs as a Cloudflare Worker that serves `dist/` as static assets
+(`wrangler.jsonc`). Pushes to `main` deploy it through the Cloudflare Git
+integration:
 
 ```bash
-npm run deploy
+npm run build
+npx wrangler deploy
 ```
 
 The page opens in English and lets you change the locale (`fr-FR`, `en`, `de`,
