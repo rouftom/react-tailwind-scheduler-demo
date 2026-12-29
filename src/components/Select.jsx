@@ -7,6 +7,7 @@ import { useEffect, useId, useRef, useState } from 'react'
  */
 export default function Select({
   label,
+  ariaLabel,
   value,
   options,
   onChange,
@@ -98,6 +99,7 @@ export default function Select({
       <button
         type="button"
         role="combobox"
+        aria-label={ariaLabel ?? label}
         aria-haspopup="listbox"
         aria-expanded={open}
         aria-controls={listboxId}
@@ -124,7 +126,7 @@ export default function Select({
         <ul
           id={listboxId}
           role="listbox"
-          aria-label={label}
+          aria-label={ariaLabel ?? label}
           className="absolute top-full z-40 mt-1 max-h-64 w-full overflow-auto rounded-[var(--rt-radius-md,0.5rem)] border border-[var(--rt-color-border,#e2e8f0)] bg-[var(--rt-color-surface,#ffffff)] p-1 text-xs"
         >
           {options.map((option, index) => (
